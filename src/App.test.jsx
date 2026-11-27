@@ -2,6 +2,7 @@ import { fireEvent, render, screen } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 import App from './App.jsx'
 import { ACTIVE_MISSION_STORAGE_KEY } from './core/activeMission.js'
+import vocab from './data/vocab.json'
 
 const MISSION_0_TITLE = 'Misión 0: El Motor del Tiempo y los Bloques'
 const MISSION_1_TITLE = 'Misión 1: Pedir Comida, Café y Cuenta'
@@ -50,6 +51,15 @@ describe('App shell', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Misión 1' }))
 
     expect(screen.getByText('1 / 8')).toBeInTheDocument()
+  })
+
+  it('opens the vocab view from the navigation bar', () => {
+    render(<App />)
+
+    fireEvent.click(screen.getByRole('button', { name: 'Vocab' }))
+
+    expect(screen.getByRole('heading', { name: 'Vocab' })).toBeInTheDocument()
+    expect(screen.getByText(`0 / ${vocab.items.length} aprendidas`)).toBeInTheDocument()
   })
 
   it('opens the map view with the cloud backup panel', () => {

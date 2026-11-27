@@ -26,12 +26,14 @@ export const VIEW_COLORS = Object.freeze({
   missions: '#FFD27D',
   games: '#C6F68D',
   errors: '#FFA6C9',
+  vocab: '#9EC5FF',
   map: '#D8C7FF',
 })
 
 export const NAV_ITEMS = Object.freeze([
   { id: 'missions', label: 'Hoy' },
   { id: 'games', label: 'Juegos' },
+  { id: 'vocab', label: 'Vocab' },
   { id: 'errors', label: 'Errores' },
   { id: 'map', label: 'Mapa' },
 ])

@@ -10,6 +10,7 @@ import HomeMissions from './pages/HomeMissions.jsx'
 import GamesHub from './pages/GamesHub.jsx'
 import ErrorsRescue from './pages/ErrorsRescue.jsx'
 import ProgressMap from './pages/ProgressMap.jsx'
+import VocabView from './pages/VocabView.jsx'
 
 const MISSIONS = getMissions()
 const ALL_CARDS = MISSIONS.flatMap((mission) => getLesson(mission).cards)
@@ -19,6 +20,7 @@ const CLOUD_CLIENT = createSupabaseClient(getSupabaseConfig())
 const VIEWS = Object.freeze({
   missions: HomeMissions,
   games: GamesHub,
+  vocab: VocabView,
   errors: ErrorsRescue,
   map: ProgressMap,
 })
