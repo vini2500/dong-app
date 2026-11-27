@@ -1,0 +1,302 @@
+{
+  "mission_id": "m1_comida",
+  "title_es": "Misión 1: Pedir Comida, Café y Cuenta",
+  "title_en": "Mission 1: Ordering Food, Coffee & Bill",
+  "book_source": "Chapter One - Food (pp. 50-51, 58-59, 68-69, 74-75)",
+  "cards": [
+    {
+      "id": "m1_01",
+      "pinyin": "nèi yòng hái shi wài dài?",
+      "traditional": "內用還是外帶？",
+      "audio_text": "內用還是外帶？",
+      "spanish": "¿Es para comer aquí o para llevar?",
+      "english": "For here or to go?",
+      "blocks": [
+        { "pinyin": "nèi yòng", "traditional": "內用", "role_es": "comer/consumir en el local", "literal": "inside + dine" },
+        { "pinyin": "hái shi", "traditional": "還是", "role_es": "o (en preguntas de elegir opción)", "literal": "or" },
+        { "pinyin": "wài dài", "traditional": "外帶", "role_es": "para llevar", "literal": "outside + take" }
+      ],
+      "context_note": {
+        "scene": "Casi en cualquier restaurante, cafetería o puesto de comida en Taiwán apenas pides.",
+        "why_not_literal": "En preguntas de A o B se usa 'hái shi' (還是), nunca 'huò zhě' (或者, que es 'o' en frases afirmativas). Aprender 'nèi yòng' y 'wài dài' de oído te salva todos los días.",
+        "pronunciation_tip": "'nèi' y 'wài' son 4º tono (caída firme). En 'hái shi', 'shi' suena suave/corto en el habla rápida taiwanesa.",
+        "cloze_target": { "block_index": 1, "hint_es": "o (en pregunta)" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "nèi yòng, xiè xie. / wài dài.",
+        "street_version_traditional": "內用，謝謝。／外帶。",
+        "tamsui_note": "En Tamsui oirás esta pregunta a cada rato: responde directo 'nèi yòng' o 'wài dài' y ya quedaste listo."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "nèi yòng.",
+        "partner_traditional": "內用。",
+        "partner_spanish": "Para comer aquí.",
+        "partner_english": "For here."
+      },
+      "distractors": [
+        { "pinyin": "nèi yòng huò zhě wài dài?", "reason_es": "Para elegir entre dos opciones en pregunta se usa 'hái shi', no 'huò zhě'." },
+        { "pinyin": "wài yòng hái shi nèi dài?", "reason_es": "Las palabras están mezcladas: 'nèi' es adentro y 'wài' es afuera/llevar." },
+        { "pinyin": "nèi yòng hái shi wài dài ma?", "reason_es": "Las preguntas con 'hái shi' (A o B) no llevan 'ma' al final." }
+      ]
+    },
+    {
+      "id": "m1_02",
+      "pinyin": "nín yào diǎn shén me?",
+      "traditional": "您要點什麼？",
+      "audio_text": "您要點什麼？",
+      "spanish": "¿Qué desea ordenar?",
+      "english": "What would you like to order?",
+      "blocks": [
+        { "pinyin": "nín", "traditional": "您", "role_es": "usted (forma cortés de 'nǐ')", "literal": "you (polite)" },
+        { "pinyin": "yào", "traditional": "要", "role_es": "querer / desear pedir", "literal": "want / would like" },
+        { "pinyin": "diǎn", "traditional": "點", "role_es": "ordenar / pedir del menú", "literal": "order" },
+        { "pinyin": "shén me", "traditional": "什麼", "role_es": "qué", "literal": "what" }
+      ],
+      "context_note": {
+        "scene": "Mesero o cajero preguntando qué vas a pedir.",
+        "why_not_literal": "'diǎn' (點) es el verbo clave para pedir comida o bebidas en un menú o mostrador ('diǎn cān' = ordenar comida).",
+        "pronunciation_tip": "'nín' sube en 2º tono; 'yào' baja en 4º tono; 'diǎn' baja y sube en 3º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "ordenar / pedir" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "wǒ yào diǎn zhè ge.",
+        "street_version_traditional": "我要點這個。",
+        "tamsui_note": "Cuando no sabes el nombre del plato, puedes decir 'wǒ yào diǎn zhè ge' (quiero pedir este) señalando el menú o la vitrina."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "wǒ yào diǎn yì bēi rè ná tiě.",
+        "partner_traditional": "我要點一杯熱拿鐵。",
+        "partner_spanish": "Quiero pedir un latte caliente.",
+        "partner_english": "I want to order a hot latte."
+      },
+      "distractors": [
+        { "pinyin": "nín diǎn yào shén me?", "reason_es": "El auxiliar 'yào' va antes del verbo 'diǎn'." },
+        { "pinyin": "shén me nín yào diǎn?", "reason_es": "'shén me' va después de 'diǎn', no al principio." },
+        { "pinyin": "nín yào chī shén me ma?", "reason_es": "No se usa 'ma' junto con 'shén me'." }
+      ]
+    },
+    {
+      "id": "m1_03",
+      "pinyin": "wǒ yào hē rè ná tiě.",
+      "traditional": "我要喝熱拿鐵。",
+      "audio_text": "我要喝熱拿鐵。",
+      "spanish": "Quiero tomar un latte caliente.",
+      "english": "I want to drink a hot latte.",
+      "blocks": [
+        { "pinyin": "wǒ", "traditional": "我", "role_es": "yo", "literal": "I" },
+        { "pinyin": "yào", "traditional": "要", "role_es": "quiero / voy a pedir", "literal": "want" },
+        { "pinyin": "hē", "traditional": "喝", "role_es": "tomar / beber", "literal": "drink" },
+        { "pinyin": "rè ná tiě", "traditional": "熱拿鐵", "role_es": "latte caliente", "literal": "hot + latte" }
+      ],
+      "context_note": {
+        "scene": "Pedir una bebida en cafetería o tienda.",
+        "why_not_literal": "En Taiwán 'rè' (熱) es caliente y 'bīng' (冰) es frío/con hielo. Al pedir bebidas suelen preguntar temperatura y dulzor.",
+        "pronunciation_tip": "'hē' es 1º tono alto y parejo; 'rè' es 4º tono fuerte; 'ná tiě' es 2º + 3º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "tomar / beber" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "wǒ yào yì bēi bīng ná tiě, wú táng.",
+        "street_version_traditional": "我要一杯冰拿鐵，無糖。",
+        "tamsui_note": "Si lo quieres frío y sin azúcar, agrega 'bīng' (冰) y 'wú táng' (無糖 = sin azúcar)."
+      },
+      "qa_pair": {
+        "type": "A",
+        "partner_pinyin": "nǐ yào hē shén me kā fēi?",
+        "partner_traditional": "你要喝什麼咖啡？",
+        "partner_spanish": "¿Qué café quieres tomar?",
+        "partner_english": "What coffee do you want to drink?"
+      },
+      "distractors": [
+        { "pinyin": "wǒ hē yào rè ná tiě.", "reason_es": "'yào' va antes del verbo 'hē'." },
+        { "pinyin": "wǒ yào chī rè ná tiě.", "reason_es": "'chī' es comer; para bebidas se usa 'hē'." },
+        { "pinyin": "wǒ yào hē ná tiě rè.", "reason_es": "El adjetivo 'rè' (caliente) va antes de 'ná tiě'." }
+      ]
+    },
+    {
+      "id": "m1_04",
+      "pinyin": "qǐng děng yí xià.",
+      "traditional": "請等一下。",
+      "audio_text": "請等一下。",
+      "spanish": "Un momento, por favor.",
+      "english": "One moment, please.",
+      "blocks": [
+        { "pinyin": "qǐng", "traditional": "請", "role_es": "por favor", "literal": "please" },
+        { "pinyin": "děng", "traditional": "等", "role_es": "esperar", "literal": "wait" },
+        { "pinyin": "yí xià", "traditional": "一下", "role_es": "un ratito / un momento", "literal": "a bit / once" }
+      ],
+      "context_note": {
+        "scene": "Pedir que te esperen mientras decides o revisas algo.",
+        "why_not_literal": "Agregar 'yí xià' (一下) suaviza el verbo y hace que 'espera' suene como 'un segundito / un ratito', mucho más natural y amable.",
+        "pronunciation_tip": "'qǐng' y 'děng' son 3º tono; 'yī' antes de 'xià' (4º tono) cambia a 2º tono ('yí xià').",
+        "cloze_target": { "block_index": 2, "hint_es": "un ratito / un momento" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "děng wǒ yí xià.",
+        "street_version_traditional": "等我一下。",
+        "tamsui_note": "Si quieres decir 'espérame un ratito', di 'děng wǒ yí xià' (等我一下)."
+      },
+      "qa_pair": {
+        "type": "A",
+        "partner_pinyin": "hǎo, qǐng děng yí xià.",
+        "partner_traditional": "好，請等一下。",
+        "partner_spanish": "Bueno, espere un momento por favor.",
+        "partner_english": "Okay, please wait a moment."
+      },
+      "distractors": [
+        { "pinyin": "qǐng yí xià děng.", "reason_es": "'yí xià' va después del verbo 'děng', no antes." },
+        { "pinyin": "děng qǐng yí xià.", "reason_es": "'qǐng' (por favor) va al inicio." },
+        { "pinyin": "qǐng děng yì gè.", "reason_es": "'yì gè' es para contar unidades/cosas, no un ratito de tiempo." }
+      ]
+    },
+    {
+      "id": "m1_05",
+      "pinyin": "qǐng kàn yí xià cài dān.",
+      "traditional": "請看一下菜單。",
+      "audio_text": "請看一下菜單。",
+      "spanish": "Por favor, revise el menú.",
+      "english": "Please take a look at our menu.",
+      "blocks": [
+        { "pinyin": "qǐng", "traditional": "請", "role_es": "por favor", "literal": "please" },
+        { "pinyin": "kàn yí xià", "traditional": "看一下", "role_es": "dar un vistazo / mirar un momento", "literal": "look + a bit" },
+        { "pinyin": "cài dān", "traditional": "菜單", "role_es": "el menú / la carta", "literal": "dish + list (menu)" }
+      ],
+      "context_note": {
+        "scene": "En un restaurante al pedir la carta o invitar a ver qué hay.",
+        "why_not_literal": "'cài dān' (菜單) es el menú de comida; 'kàn yí xià' transmite 'echar un ojo rápido' de forma cortés.",
+        "pronunciation_tip": "'cài' es 4º tono (baja firme) y 'dān' es 1º tono (alto y plano).",
+        "cloze_target": { "block_index": 2, "hint_es": "el menú" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "kě yǐ gěi wǒ kàn cài dān ma?",
+        "street_version_traditional": "可以給我看菜單嗎？",
+        "tamsui_note": "Cuando tú quieras pedir el menú en un local, 'kě yǐ gěi wǒ kàn cài dān ma?' (¿me puede mostrar el menú?) es súper natural."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "hǎo de, gěi nín cài dān.",
+        "partner_traditional": "好的，給您菜單。",
+        "partner_spanish": "Claro, aquí tiene el menú.",
+        "partner_english": "Sure, here is the menu."
+      },
+      "distractors": [
+        { "pinyin": "qǐng cài dān kàn yí xià.", "reason_es": "El verbo ('kàn yí xià') va antes del objeto ('cài dān')." },
+        { "pinyin": "qǐng kàn yí xià mǎi dān.", "reason_es": "'mǎi dān' es pagar la cuenta, no el menú." },
+        { "pinyin": "qǐng kàn yí xià wài dài.", "reason_es": "'wài dài' es para llevar, no el menú." }
+      ]
+    },
+    {
+      "id": "m1_06",
+      "pinyin": "wǒ yào mǎi dān.",
+      "traditional": "我要買單。",
+      "audio_text": "我要買單。",
+      "spanish": "Quiero pedir la cuenta / pagar.",
+      "english": "I want to pay the bill.",
+      "blocks": [
+        { "pinyin": "wǒ", "traditional": "我", "role_es": "yo", "literal": "I" },
+        { "pinyin": "yào", "traditional": "要", "role_es": "quiero / voy a", "literal": "want" },
+        { "pinyin": "mǎi dān", "traditional": "買單", "role_es": "pedir la cuenta / pagar la cuenta", "literal": "buy + bill" }
+      ],
+      "context_note": {
+        "scene": "Al terminar de comer o tomar algo y querer pagar.",
+        "why_not_literal": "Literalmente dice 'comprar la cuenta', pero es la expresión estándar en Taiwán para decir 'la cuenta, por favor / voy a pagar'.",
+        "pronunciation_tip": "'mǎi' es 3º tono (baja y sube) y 'dān' es 1º tono (alto y plano). No confundir 'mǎi' (3º, comprar) con 'mài' (4º, vender).",
+        "cloze_target": { "block_index": 2, "hint_es": "pagar / la cuenta" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "lǎo bǎn, mǎi dān!",
+        "street_version_traditional": "老闆，買單！",
+        "tamsui_note": "En locales pequeños o puestos de Taiwán es muy común decir 'lǎo bǎn, mǎi dān!' (¡jefe/encargado, la cuenta!)."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "qǐng wèn yào shuā kǎ hái shi fù xiàn?",
+        "partner_traditional": "請問要刷卡還是付現？",
+        "partner_spanish": "¿Desea pagar con tarjeta o en efectivo?",
+        "partner_english": "Would you like to pay by credit card or cash?"
+      },
+      "distractors": [
+        { "pinyin": "wǒ mǎi yào dān.", "reason_es": "'yào' va antes de 'mǎi dān'." },
+        { "pinyin": "wǒ yào mài dān.", "reason_es": "'mài' (4º tono) significa vender; para pagar la cuenta es 'mǎi' (3º tono)." },
+        { "pinyin": "wǒ yào dìng wèi.", "reason_es": "'dìng wèi' es reservar mesa, no pedir la cuenta." }
+      ]
+    },
+    {
+      "id": "m1_07",
+      "pinyin": "qǐng wèn yào shuā kǎ hái shi fù xiàn?",
+      "traditional": "請問要刷卡還是付現？",
+      "audio_text": "請問要刷卡還是付現？",
+      "spanish": "¿Paga con tarjeta o en efectivo?",
+      "english": "Would you like to pay by credit card or cash?",
+      "blocks": [
+        { "pinyin": "qǐng wèn", "traditional": "請問", "role_es": "disculpe / una pregunta (cortés)", "literal": "please + ask" },
+        { "pinyin": "yào", "traditional": "要", "role_es": "va a / desea", "literal": "want / will" },
+        { "pinyin": "shuā kǎ", "traditional": "刷卡", "role_es": "pagar con tarjeta", "literal": "swipe + card" },
+        { "pinyin": "hái shi", "traditional": "還是", "role_es": "o", "literal": "or" },
+        { "pinyin": "fù xiàn", "traditional": "付現", "role_es": "pagar en efectivo", "literal": "pay + cash" }
+      ],
+      "context_note": {
+        "scene": "En la caja al momento de pagar.",
+        "why_not_literal": "'shuā kǎ' es pasar/pagar con tarjeta y 'fù xiàn' (abreviatura de 付現金) es pagar en efectivo.",
+        "pronunciation_tip": "'shuā' es 1º tono y 'kǎ' es 3º tono; 'fù' es 4º tono y 'xiàn' es 4º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "pagar con tarjeta" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "fù xiàn. / shuā kǎ.",
+        "street_version_traditional": "付現。／刷卡。",
+        "tamsui_note": "Si el cajero te pregunta esto, responder 'fù xiàn' (efectivo) o 'shuā kǎ' (tarjeta) es clarísimo y directo."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "fù xiàn.",
+        "partner_traditional": "付現。",
+        "partner_spanish": "En efectivo.",
+        "partner_english": "Cash."
+      },
+      "distractors": [
+        { "pinyin": "qǐng wèn yào fù xiàn hái shi shuā kǎ ma?", "reason_es": "La pregunta con 'hái shi' no lleva 'ma' al final." },
+        { "pinyin": "qǐng wèn yào shuā kǎ huò zhě fù xiàn?", "reason_es": "Para elegir opción en pregunta se usa 'hái shi'." },
+        { "pinyin": "qǐng wèn yào kàn cài dān hái shi fù xiàn?", "reason_es": "'kàn cài dān' es ver el menú, no pagar con tarjeta." }
+      ]
+    },
+    {
+      "id": "m1_08",
+      "pinyin": "wǒ men diǎn le fú wù shēng tuī jiàn de cài.",
+      "traditional": "我們點了服務生推薦的菜。",
+      "audio_text": "我們點了服務生推薦的菜。",
+      "spanish": "Pedimos los platos que recomendó el mesero.",
+      "english": "We ordered the dishes recommended by the waiter.",
+      "blocks": [
+        { "pinyin": "wǒ men", "traditional": "我們", "role_es": "nosotros", "literal": "we" },
+        { "pinyin": "diǎn le", "traditional": "點了", "role_es": "pedimos / ordenamos (completado)", "literal": "order + completed" },
+        { "pinyin": "fú wù shēng", "traditional": "服務生", "role_es": "mesero / personal de servicio", "literal": "service + person" },
+        { "pinyin": "tuī jiàn de", "traditional": "推薦的", "role_es": "que recomendó (modificador con 'de')", "literal": "recommend + fw" },
+        { "pinyin": "cài", "traditional": "菜", "role_es": "platos / comida", "literal": "dishes" }
+      ],
+      "context_note": {
+        "scene": "Contar qué pediste en un restaurante.",
+        "why_not_literal": "En chino la descripción ('tuī jiàn de' = que recomendó) va ANTES del sustantivo ('cài' = platos), justo al revés del español ('los platos que recomendó').",
+        "pronunciation_tip": "'tuī jiàn' es 1º + 4º tono; 'de' va suave y rápido uniendo la frase al sustantivo.",
+        "cloze_target": { "block_index": 3, "hint_es": "que recomendó" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "nǐ men yǒu shén me tuī jiàn de ma?",
+        "street_version_traditional": "你們有什麼推薦的嗎？",
+        "tamsui_note": "Una frase de oro en Taiwán cuando no sabes qué pedir: 'nǐ men yǒu shén me tuī jiàn de ma?' (¿qué tienen recomendado?)."
+      },
+      "qa_pair": {
+        "type": "A",
+        "partner_pinyin": "nǐ men diǎn le shén me cài?",
+        "partner_traditional": "你們點了什麼菜？",
+        "partner_spanish": "¿Qué platos pidieron?",
+        "partner_english": "What dishes did you order?"
+      },
+      "distractors": [
+        { "pinyin": "wǒ men le diǎn fú wù shēng tuī jiàn de cài.", "reason_es": "'le' de acción completada va después del verbo 'diǎn', no antes." },
+        { "pinyin": "wǒ men diǎn le cài tuī jiàn de fú wù shēng.", "reason_es": "El orden quedó invertido: 'tuī jiàn de' describe 'cài', no a 'fú wù shēng'." },
+        { "pinyin": "wǒ men zài diǎn le fú wù shēng tuī jiàn de cài.", "reason_es": "'zài' (en progreso) no combina con 'diǎn le' (ya completado)." }
+      ]
+    }
+  ]
+}
