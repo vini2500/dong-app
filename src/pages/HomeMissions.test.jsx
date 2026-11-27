@@ -1,0 +1,79 @@
+import { fireEvent, render, screen, waitFor } from '@testing-library/react'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import lesson from '../data/lessons/m0_cimientos.json'
+import HomeMissions from './HomeMissions.jsx'
+
+const card = lesson.cards[0]
+
+class FakeUtterance {
+  constructor(text) {
+    this.text = text
+  }
+}
+
+describe('HomeMissions', () => {
+  let synth
+
+  beforeEach(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      value: { writeText: vi.fn().mockResolvedValue(undefined) },
+      configurable: true,
+    })
+    synth = { speak: vi.fn(), cancel: vi.fn() }
+    vi.stubGlobal('speechSynthesis', synth)
+    vi.stubGlobal('SpeechSynthesisUtterance', FakeUtterance)
+  })
+
+  afterEach(() => {
+    vi.unstubAllGlobals()
+  })
+
+  it('shows the pinyin and the Spanish meaning by default', () => {
+    render(<HomeMissions />)
+
+    expect(screen.getByText(card.pinyin)).toBeInTheDocument()
+    expect(screen.getByText(card.spanish)).toBeInTheDocument()
+  })
+
+  it('keeps English hidden until the EN layer is turned on', () => {
+    render(<HomeMissions />)
+
+    expect(screen.queryByText(card.english)).not.toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: 'EN' }))
+
+    expect(screen.getByText(card.english)).toBeInTheDocument()
+  })
+
+  it('keeps traditional characters hidden until the 繁體 layer is turned on', () => {
+    render(<HomeMissions />)
+
+    expect(screen.queryByText(card.traditional)).not.toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: '繁體' }))
+
+    expect(screen.getByText(card.traditional)).toBeInTheDocument()
+  })
+
+  it('plays the phrase at slow speed from the audio pill', () => {
+    render(<HomeMissions />)
+
+    fireEvent.click(screen.getByRole('button', { name: /lento/i }))
+
+    const utterance = synth.speak.mock.calls[0][0]
+    expect(utterance.text).toBe(card.audio_text)
+    expect(utterance.rate).toBe(0.7)
+  })
+
+  it('copies a doubt prompt that contains the phrase when pressing Copiar duda', async () => {
+    render(<HomeMissions />)
+
+    fireEvent.click(screen.getByRole('button', { name: /copiar duda/i }))
+
+    await waitFor(() =>
+      expect(navigator.clipboard.writeText).toHaveBeenCalledWith(
+        expect.stringContaining(card.pinyin),
+      ),
+    )
+  })
+})

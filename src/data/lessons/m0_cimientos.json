@@ -1,0 +1,45 @@
+{
+  "mission_id": "m0_cimientos",
+  "title_es": "Misión 0: El Motor del Tiempo y los Bloques",
+  "title_en": "Mission 0: Tense Engine & Sentence Blocks",
+  "book_source": "Verb Tenses (pp. 24-29) & Cap. 1 (pp. 34-39, 50-51)",
+  "cards": [
+    {
+      "id": "m0_01",
+      "pinyin": "nǐ měi tiān wǎn shàng jǐ diǎn chī fàn?",
+      "traditional": "你每天晚上幾點吃飯？",
+      "audio_text": "你每天晚上幾點吃飯？",
+      "spanish": "¿A qué hora cenas todas las noches?",
+      "english": "What time do you eat each evening?",
+      "blocks": [
+        { "pinyin": "nǐ", "traditional": "你", "role_es": "tú (sujeto)", "literal": "you" },
+        { "pinyin": "měi tiān wǎn shàng", "traditional": "每天晚上", "role_es": "todas las noches (tiempo va ANTES del verbo)", "literal": "every evening" },
+        { "pinyin": "jǐ diǎn", "traditional": "幾點", "role_es": "a qué hora (pregunta en el lugar del dato)", "literal": "what time" },
+        { "pinyin": "chī fàn", "traditional": "吃飯", "role_es": "comer / cenar (acción al final)", "literal": "eat rice/meal" }
+      ],
+      "context_note": {
+        "scene": "Conversación casual sobre rutinas diarias (amigos o compañeros).",
+        "why_not_literal": "En chino el tiempo siempre va ANTES del verbo, y 'chī fàn' (lit. comer arroz) significa simplemente 'comer/cenar'. Además, la pregunta 'jǐ diǎn' NO se mueve al principio como en español.",
+        "pronunciation_tip": "Ojo con los dos 3os tonos seguidos: 'nǐ' + 'měi' suena como 'ní měi' (el primero sube).",
+        "cloze_target": { "block_index": 2, "hint_es": "¿A qué hora?" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "nǐ wǎn shàng dōu jǐ diǎn chī fàn?",
+        "street_version_traditional": "你晚上都幾點吃飯？",
+        "tamsui_note": "En Taiwán se mete mucho 'dōu' (都 = normalmente/siempre) para sonar relajado en vez de sonar a interrogatorio."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "wǒ měi tiān wǎn shàng liù diǎn chī fàn.",
+        "partner_traditional": "我每天晚上六點吃飯。",
+        "partner_spanish": "Ceno a las seis todas las noches.",
+        "partner_english": "I eat at 6 o'clock every evening."
+      },
+      "distractors": [
+        { "pinyin": "jǐ diǎn nǐ měi tiān wǎn shàng chī fàn?", "reason_es": "Error típico de hispanohablante: poner '¿a qué hora?' al inicio." },
+        { "pinyin": "nǐ chī fàn měi tiān wǎn shàng jǐ diǎn?", "reason_es": "Orden invertido: el tiempo nunca va después de la acción." },
+        { "pinyin": "nǐ měi tiān wǎn shàng chī fàn jǐ diǎn?", "reason_es": "La hora específica va justo antes del verbo, no al final." }
+      ]
+    }
+  ]
+}

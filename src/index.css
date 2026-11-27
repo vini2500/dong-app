@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-zh: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}

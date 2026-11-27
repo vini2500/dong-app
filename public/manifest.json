@@ -1,0 +1,14 @@
+{
+  "name": "Dòng (動)",
+  "short_name": "Dòng",
+  "description": "Aprende mandarín tradicional taiwanés con pinyin y audio.",
+  "lang": "es",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#FFD27D",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
