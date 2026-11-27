@@ -11,11 +11,11 @@ const EMPTY_STATS = Object.freeze({
   lastReviewedAt: null,
 })
 
-function isPlainObject(value) {
+export function isPlainObject(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value)
 }
 
-function readStore() {
+export function readStore() {
   try {
     const raw = localStorage.getItem(SRS_STORAGE_KEY)
     const parsed = raw ? JSON.parse(raw) : {}
@@ -26,7 +26,7 @@ function readStore() {
   }
 }
 
-function writeStore(store) {
+export function writeStore(store) {
   try {
     localStorage.setItem(SRS_STORAGE_KEY, JSON.stringify(store))
   } catch {
@@ -47,6 +47,36 @@ function isMastered(stats) {
     stats.correct >= MASTERY_MIN_CORRECT &&
     accuracyOf(stats) >= MASTERY_MIN_ACCURACY &&
     stats.lastResult === 'correct'
+  )
+}
+
+/** Una entrada de la nube solo se acepta si tiene la forma exacta de estadísticas. */
+export function isValidStatsEntry(entry) {
+  return (
+    isPlainObject(entry) &&
+    Number.isInteger(entry.attempts) &&
+    Number.isInteger(entry.correct) &&
+    Number.isInteger(entry.wrong) &&
+    (entry.lastResult === 'correct' || entry.lastResult === 'wrong') &&
+    typeof entry.lastReviewedAt === 'string'
+  )
+}
+
+function newerEntry(local, remote) {
+  if (!local) {
+    return remote
+  }
+  if (!remote) {
+    return local
+  }
+  return remote.lastReviewedAt > local.lastReviewedAt ? remote : local
+}
+
+/** Une dos almacenes por tarjeta: gana la entrada con la fecha de repaso más reciente. */
+export function mergeSrsStores(localStore, remoteStore) {
+  const cardIds = new Set([...Object.keys(localStore), ...Object.keys(remoteStore)])
+  return Object.fromEntries(
+    [...cardIds].map((cardId) => [cardId, newerEntry(localStore[cardId], remoteStore[cardId])]),
   )
 }
 

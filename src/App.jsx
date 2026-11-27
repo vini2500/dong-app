@@ -4,6 +4,8 @@ import { DEFAULT_LAYERS, VIEW_COLORS } from './config/appConfig.js'
 import { readActiveMissionId, writeActiveMissionId } from './core/activeMission.js'
 import { findMission, getLesson, getMissions } from './core/missionCatalog.js'
 import { recordCardResult } from './core/srsEngine.js'
+import { createSupabaseClient, getSupabaseConfig } from './core/supabaseSync.js'
+import { useCloudSync } from './core/useCloudSync.js'
 import HomeMissions from './pages/HomeMissions.jsx'
 import GamesHub from './pages/GamesHub.jsx'
 import ErrorsRescue from './pages/ErrorsRescue.jsx'
@@ -11,6 +13,8 @@ import ProgressMap from './pages/ProgressMap.jsx'
 
 const MISSIONS = getMissions()
 const ALL_CARDS = MISSIONS.flatMap((mission) => getLesson(mission).cards)
+// Sin variables de entorno el cliente es null y la app funciona solo en local.
+const CLOUD_CLIENT = createSupabaseClient(getSupabaseConfig())
 
 const VIEWS = Object.freeze({
   missions: HomeMissions,
@@ -27,6 +31,7 @@ export default function App() {
   const [activeView, setActiveView] = useState('missions')
   const [activeMissionId, setActiveMissionId] = useState(() => readActiveMissionId(MISSIONS))
   const [layers, setLayers] = useState(DEFAULT_LAYERS)
+  const cloud = useCloudSync(CLOUD_CLIENT)
   const mission = findMission(MISSIONS, activeMissionId)
   const lesson = getLesson(mission)
   const ActiveView = VIEWS[activeView]
@@ -55,6 +60,7 @@ export default function App() {
           onToggleLayer={handleToggleLayer}
           onSelectMission={handleSelectMission}
           onResult={handleResult}
+          cloud={cloud}
         />
       </div>
       <BottomNav activeView={activeView} onChange={setActiveView} />

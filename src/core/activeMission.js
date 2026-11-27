@@ -11,6 +11,15 @@ export function readActiveMissionId(missions) {
   }
 }
 
+/** Devuelve el id guardado tal cual, sin validarlo contra el roadmap. Null si no hay nada o no hay almacenamiento. */
+export function readStoredMissionId() {
+  try {
+    return localStorage.getItem(ACTIVE_MISSION_STORAGE_KEY)
+  } catch {
+    return null
+  }
+}
+
 export function writeActiveMissionId(missionId) {
   try {
     localStorage.setItem(ACTIVE_MISSION_STORAGE_KEY, missionId)

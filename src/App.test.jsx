@@ -52,6 +52,15 @@ describe('App shell', () => {
     expect(screen.getByText('1 / 8')).toBeInTheDocument()
   })
 
+  it('opens the map view with the cloud backup panel', () => {
+    render(<App />)
+
+    fireEvent.click(screen.getByRole('button', { name: 'Mapa' }))
+
+    expect(screen.getByRole('heading', { name: 'Mapa' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Nube / Respaldo' })).toBeInTheDocument()
+  })
+
   it('opens the mission that was active on the previous visit', () => {
     localStorage.setItem(ACTIVE_MISSION_STORAGE_KEY, 'm1_comida')
 
