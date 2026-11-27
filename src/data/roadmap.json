@@ -1,0 +1,20 @@
+{
+  "missions": [
+    {
+      "id": "m0_cimientos",
+      "file": "m0_cimientos.json",
+      "order": 0,
+      "badge_es": "Base",
+      "title_es": "Misión 0: El Motor del Tiempo y los Bloques",
+      "title_en": "Mission 0: Tense Engine & Sentence Blocks"
+    },
+    {
+      "id": "m1_comida",
+      "file": "m1_comida.json",
+      "order": 1,
+      "badge_es": "Comida y Café",
+      "title_es": "Misión 1: Pedir Comida, Café y Cuenta",
+      "title_en": "Mission 1: Ordering Food, Coffee & Bill"
+    }
+  ]
+}

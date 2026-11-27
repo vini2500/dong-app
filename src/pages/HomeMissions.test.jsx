@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import lesson from '../data/lessons/m0_cimientos.json'
-import HomeMissions from './HomeMissions.jsx'
+import App from '../App.jsx'
 
 const card = lesson.cards[0]
 
@@ -29,14 +29,14 @@ describe('HomeMissions', () => {
   })
 
   it('shows the pinyin and the Spanish meaning by default', () => {
-    render(<HomeMissions />)
+    render(<App />)
 
     expect(screen.getByText(card.pinyin)).toBeInTheDocument()
     expect(screen.getByText(card.spanish)).toBeInTheDocument()
   })
 
   it('keeps English hidden until the EN layer is turned on', () => {
-    render(<HomeMissions />)
+    render(<App />)
 
     expect(screen.queryByText(card.english)).not.toBeInTheDocument()
 
@@ -46,7 +46,7 @@ describe('HomeMissions', () => {
   })
 
   it('keeps traditional characters hidden until the 繁體 layer is turned on', () => {
-    render(<HomeMissions />)
+    render(<App />)
 
     expect(screen.queryByText(card.traditional)).not.toBeInTheDocument()
 
@@ -56,7 +56,7 @@ describe('HomeMissions', () => {
   })
 
   it('plays the phrase at slow speed from the audio pill', () => {
-    render(<HomeMissions />)
+    render(<App />)
 
     fireEvent.click(screen.getByRole('button', { name: /lento/i }))
 
@@ -66,7 +66,7 @@ describe('HomeMissions', () => {
   })
 
   it('plays only the tapped block, in zh-TW at normal speed', () => {
-    render(<HomeMissions />)
+    render(<App />)
 
     fireEvent.click(screen.getByRole('button', { name: 'Escuchar nǐ' }))
 
@@ -77,7 +77,7 @@ describe('HomeMissions', () => {
   })
 
   it('shows the card position and disables navigation when the mission has one card', () => {
-    render(<HomeMissions />)
+    render(<App />)
 
     expect(screen.getByText('1 / 1')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Anterior' })).toBeDisabled()
@@ -85,7 +85,7 @@ describe('HomeMissions', () => {
   })
 
   it('copies a doubt prompt from inside the context sheet', async () => {
-    render(<HomeMissions />)
+    render(<App />)
 
     fireEvent.click(screen.getByRole('button', { name: /ver contexto/i }))
     const sheet = screen.getByRole('dialog')

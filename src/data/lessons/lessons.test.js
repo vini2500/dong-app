@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import lesson from './m0_cimientos.json'
+import roadmap from '../roadmap.json'
+
+const LESSONS = import.meta.glob('./*.json', { eager: true, import: 'default' })
 
 const REQUIRED_CARD_FIELDS = [
   'id',
@@ -16,9 +18,24 @@ const REQUIRED_CARD_FIELDS = [
 ]
 const PUNCTUATION_PATTERN = /[?？.。!！]/g
 
-describe('m0_cimientos lesson data', () => {
-  it('declares a mission id and at least one card', () => {
-    expect(lesson.mission_id).toBe('m0_cimientos')
+describe('lesson files and roadmap.json', () => {
+  it('lists every lesson JSON in the folder in roadmap.json', () => {
+    const listedFiles = roadmap.missions.map((mission) => `./${mission.file}`).sort()
+
+    expect(Object.keys(LESSONS).sort()).toEqual(listedFiles)
+  })
+})
+
+describe.each(roadmap.missions)('mission $id', (mission) => {
+  const lesson = LESSONS[`./${mission.file}`]
+
+  it('has a lesson file that matches its roadmap entry', () => {
+    expect(lesson).toBeDefined()
+    expect(lesson.mission_id).toBe(mission.id)
+    expect(lesson.title_es).toBe(mission.title_es)
+  })
+
+  it('has at least one card', () => {
     expect(lesson.cards.length).toBeGreaterThan(0)
   })
 
@@ -44,7 +61,7 @@ describe('m0_cimientos lesson data', () => {
     }
   })
 
-  it('points the cloze target at an existing block', () => {
+  it('points each cloze target at an existing block', () => {
     for (const card of lesson.cards) {
       const { block_index: blockIndex } = card.context_note.cloze_target
       expect(blockIndex).toBeGreaterThanOrEqual(0)

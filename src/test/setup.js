@@ -5,4 +5,5 @@ import { afterEach } from 'vitest'
 // Vitest no activa `globals`, así que RTL no limpia el DOM solo entre pruebas.
 afterEach(() => {
   cleanup()
+  localStorage.clear()
 })

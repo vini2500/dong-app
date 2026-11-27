@@ -1,36 +1,44 @@
 import { fireEvent, render, screen } from '@testing-library/react'
-import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
+import { DEFAULT_LAYERS } from '../config/appConfig.js'
 import HomeMissions from './HomeMissions.jsx'
 
-vi.mock('../data/lessons/m0_cimientos.json', () => {
-  const makeCard = (number) => ({
-    id: `card_${number}`,
-    pinyin: `pinyin ${number}`,
-    traditional: `字${number}`,
-    audio_text: `字${number}`,
-    spanish: `Frase ${['uno', 'dos', 'tres'][number - 1]}`,
-    english: `Phrase ${number}`,
-    blocks: [],
-    context_note: {},
-    taiwan_local: {},
-    qa_pair: {},
-  })
-  return {
-    default: {
-      title_es: 'Misión de prueba',
-      cards: [makeCard(1), makeCard(2), makeCard(3)],
-    },
-  }
+const makeCard = (number) => ({
+  id: `card_${number}`,
+  pinyin: `pinyin ${number}`,
+  traditional: `字${number}`,
+  audio_text: `字${number}`,
+  spanish: `Frase ${['uno', 'dos', 'tres'][number - 1]}`,
+  english: `Phrase ${number}`,
+  blocks: [],
+  context_note: {},
+  taiwan_local: {},
+  qa_pair: {},
 })
 
-describe('HomeMissions navigation between cards', () => {
-  beforeEach(() => {
-    vi.stubGlobal('speechSynthesis', { speak: vi.fn(), cancel: vi.fn() })
-    vi.stubGlobal('SpeechSynthesisUtterance', class {})
-  })
+const MISSION = { id: 'mock', order: 0, badge_es: 'Prueba', title_es: 'Misión de prueba' }
+const LESSON = {
+  mission_id: 'mock',
+  title_es: 'Misión de prueba',
+  cards: [makeCard(1), makeCard(2), makeCard(3)],
+}
 
+function renderHome() {
+  return render(
+    <HomeMissions
+      missions={[MISSION]}
+      mission={MISSION}
+      lesson={LESSON}
+      layers={DEFAULT_LAYERS}
+      onToggleLayer={vi.fn()}
+      onSelectMission={vi.fn()}
+    />,
+  )
+}
+
+describe('HomeMissions navigation between cards', () => {
   it('starts on the first card with Anterior disabled', () => {
-    render(<HomeMissions />)
+    renderHome()
 
     expect(screen.getByText('1 / 3')).toBeInTheDocument()
     expect(screen.getByText('Frase uno')).toBeInTheDocument()
@@ -38,7 +46,7 @@ describe('HomeMissions navigation between cards', () => {
   })
 
   it('moves forward and shows only the next card', () => {
-    render(<HomeMissions />)
+    renderHome()
 
     fireEvent.click(screen.getByRole('button', { name: 'Siguiente' }))
 
@@ -48,7 +56,7 @@ describe('HomeMissions navigation between cards', () => {
   })
 
   it('moves back to the previous card', () => {
-    render(<HomeMissions />)
+    renderHome()
 
     fireEvent.click(screen.getByRole('button', { name: 'Siguiente' }))
     fireEvent.click(screen.getByRole('button', { name: 'Anterior' }))
@@ -57,7 +65,7 @@ describe('HomeMissions navigation between cards', () => {
   })
 
   it('disables Siguiente on the last card', () => {
-    render(<HomeMissions />)
+    renderHome()
 
     fireEvent.click(screen.getByRole('button', { name: 'Siguiente' }))
     fireEvent.click(screen.getByRole('button', { name: 'Siguiente' }))

@@ -1,10 +1,14 @@
 import { useState } from 'react'
 import BottomNav from './ui/BottomNav.jsx'
-import { VIEW_COLORS } from './config/appConfig.js'
+import { DEFAULT_LAYERS, VIEW_COLORS } from './config/appConfig.js'
+import { readActiveMissionId, writeActiveMissionId } from './core/activeMission.js'
+import { findMission, getLesson, getMissions } from './core/missionCatalog.js'
 import HomeMissions from './pages/HomeMissions.jsx'
 import GamesHub from './pages/GamesHub.jsx'
 import ErrorsRescue from './pages/ErrorsRescue.jsx'
 import ProgressMap from './pages/ProgressMap.jsx'
+
+const MISSIONS = getMissions()
 
 const VIEWS = Object.freeze({
   missions: HomeMissions,
@@ -15,7 +19,20 @@ const VIEWS = Object.freeze({
 
 export default function App() {
   const [activeView, setActiveView] = useState('missions')
+  const [activeMissionId, setActiveMissionId] = useState(() => readActiveMissionId(MISSIONS))
+  const [layers, setLayers] = useState(DEFAULT_LAYERS)
+  const mission = findMission(MISSIONS, activeMissionId)
+  const lesson = getLesson(mission)
   const ActiveView = VIEWS[activeView]
+
+  function handleSelectMission(missionId) {
+    setActiveMissionId(missionId)
+    writeActiveMissionId(missionId)
+  }
+
+  function handleToggleLayer(key) {
+    setLayers((current) => ({ ...current, [key]: !current[key] }))
+  }
 
   return (
     <div
@@ -23,7 +40,14 @@ export default function App() {
       style={{ backgroundColor: VIEW_COLORS[activeView] }}
     >
       <div className="mx-auto max-w-md">
-        <ActiveView />
+        <ActiveView
+          missions={MISSIONS}
+          mission={mission}
+          lesson={lesson}
+          layers={layers}
+          onToggleLayer={handleToggleLayer}
+          onSelectMission={handleSelectMission}
+        />
       </div>
       <BottomNav activeView={activeView} onChange={setActiveView} />
     </div>
