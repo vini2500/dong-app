@@ -23,6 +23,14 @@
       "badge_es": "Transporte",
       "title_es": "Misión 2: Transporte, Rutas y Tamsui",
       "title_en": "Mission 2: Transportation, Routes & Tamsui"
+    },
+    {
+      "id": "m3_7eleven",
+      "file": "m3_7eleven.json",
+      "order": 3,
+      "badge_es": "7-Eleven y Pagos",
+      "title_es": "Misión 3: 7-Eleven, Pagos y Trámites",
+      "title_en": "Mission 3: 7-Eleven, Bills & Daily Errands"
     }
   ]
 }

@@ -1,0 +1,301 @@
+{
+  "mission_id": "m3_7eleven",
+  "title_es": "Misión 3: 7-Eleven, Pagos y Trámites",
+  "title_en": "Mission 3: 7-Eleven, Bills & Daily Errands",
+  "book_source": "Chapter Five - Convenience Store & Errands (pp. 202-203, 208)",
+  "cards": [
+    {
+      "id": "m3_01",
+      "pinyin": "nǐ cháng cháng qù Seven ma?",
+      "traditional": "你常常去 Seven 嗎？",
+      "audio_text": "你常常去 Seven 嗎？",
+      "spanish": "¿Vas seguido a 7-Eleven?",
+      "english": "Do you go to 7-Eleven often?",
+      "blocks": [
+        { "pinyin": "nǐ", "traditional": "你", "role_es": "tú", "literal": "you" },
+        { "pinyin": "cháng cháng", "traditional": "常常", "role_es": "a menudo / seguido (antes del verbo)", "literal": "often" },
+        { "pinyin": "qù Seven", "traditional": "去 Seven", "role_es": "ir a 7-Eleven", "literal": "go + 7-Eleven" },
+        { "pinyin": "ma", "traditional": "嗎", "role_es": "partícula de pregunta Sí/No", "literal": "question" }
+      ],
+      "context_note": {
+        "scene": "Preguntar por la frecuencia de ir a una tienda de conveniencia.",
+        "why_not_literal": "En Taiwán todo el mundo dice 'Seven' para referirse a 7-Eleven, y 'chāo shāng' (超商) o 'biàn lì shāng diàn' (便利商店) para tiendas de conveniencia en general.",
+        "pronunciation_tip": "'cháng cháng' es 2º + 2º tono; 'ma' al final va suave y ligero.",
+        "cloze_target": { "block_index": 1, "hint_es": "a menudo / seguido" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "yīn wèi tái wān de Seven hěn fāng biàn.",
+        "street_version_traditional": "因為台灣的 Seven 很方便。",
+        "tamsui_note": "En Taiwán 'hěn fāng biàn' (很方便 = muy práctico/conveniente) es la respuesta clásica para explicar por qué vas tanto al Seven."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "duì ya, yīn wèi tái wān de Seven hěn fāng biàn.",
+        "partner_traditional": "對呀！因為台灣的 Seven 很方便。",
+        "partner_spanish": "¡Sí! Porque los 7-Eleven de Taiwán son muy convenientes.",
+        "partner_english": "Yes! Because 7-Eleven in Taiwan is very convenient."
+      },
+      "distractors": [
+        { "pinyin": "nǐ qù cháng cháng Seven ma?", "reason_es": "'cháng cháng' (frecuencia) va antes del verbo 'qù', no después." },
+        { "pinyin": "nǐ cháng cháng Seven qù ma?", "reason_es": "El verbo 'qù' va antes del lugar 'Seven'." },
+        { "pinyin": "nǐ cháng cháng qù Seven ne?", "reason_es": "Para pregunta directa de Sí/No se usa 'ma', no 'ne'." }
+      ]
+    },
+    {
+      "id": "m3_02",
+      "pinyin": "Seven lǐ yǒu tí kuǎn jī ma?",
+      "traditional": "Seven 裡有提款機嗎？",
+      "audio_text": "Seven 裡有提款機嗎？",
+      "spanish": "¿Dentro de 7-Eleven hay cajero automático?",
+      "english": "Is there an ATM machine at 7-Eleven?",
+      "blocks": [
+        { "pinyin": "Seven lǐ", "traditional": "Seven 裡", "role_es": "dentro de 7-Eleven", "literal": "7-Eleven + inside" },
+        { "pinyin": "yǒu", "traditional": "有", "role_es": "haber / tener", "literal": "there is / have" },
+        { "pinyin": "tí kuǎn jī", "traditional": "提款機", "role_es": "cajero automático (ATM)", "literal": "withdraw + money + machine" },
+        { "pinyin": "ma", "traditional": "嗎", "role_es": "pregunta Sí/No", "literal": "question" }
+      ],
+      "context_note": {
+        "scene": "Buscar un cajero automático para sacar efectivo en Taiwán.",
+        "why_not_literal": "'lǐ' (裡) va después del lugar ('Seven lǐ' = adentro del Seven), al revés del español ('dentro de...'). 'tí kuǎn jī' es ATM.",
+        "pronunciation_tip": "'tí kuǎn jī' es 2º + 3º + 1º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "cajero automático" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "yǒu, zài nà biān.",
+        "street_version_traditional": "有，在那邊。",
+        "tamsui_note": "Si necesitas efectivo rápido en Tamsui, casi todos los Seven y FamilyMart tienen cajero adentro o junto a la entrada."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "yǒu.",
+        "partner_traditional": "有。",
+        "partner_spanish": "Sí, hay.",
+        "partner_english": "Yes."
+      },
+      "distractors": [
+        { "pinyin": "lǐ Seven yǒu tí kuǎn jī ma?", "reason_es": "'lǐ' (adentro) va después del lugar ('Seven lǐ'), no antes." },
+        { "pinyin": "Seven lǐ shì tí kuǎn jī ma?", "reason_es": "Para preguntar si existe o hay algo se usa 'yǒu', no 'shì'." },
+        { "pinyin": "Seven lǐ yǒu tí kuǎn jī ne?", "reason_es": "La pregunta cerrada de Sí/No lleva 'ma' al final." }
+      ]
+    },
+    {
+      "id": "m3_03",
+      "pinyin": "nǐ tōng cháng qù nǎ yì jiā chāo shāng jiǎo xué fèi?",
+      "traditional": "你通常去哪一家超商繳學費？",
+      "audio_text": "你通常去哪一家超商繳學費？",
+      "spanish": "¿A qué tienda de conveniencia vas normalmente a pagar matrícula?",
+      "english": "Which convenience store do you usually go to pay tuition fees?",
+      "blocks": [
+        { "pinyin": "nǐ", "traditional": "你", "role_es": "tú", "literal": "you" },
+        { "pinyin": "tōng cháng qù", "traditional": "通常去", "role_es": "normalmente ir a", "literal": "usually + go" },
+        { "pinyin": "nǎ yì jiā chāo shāng", "traditional": "哪一家超商", "role_es": "qué tienda de conveniencia", "literal": "which + one+unit + convenience store" },
+        { "pinyin": "jiǎo xué fèi", "traditional": "繳學費", "role_es": "pagar matrícula / cuota", "literal": "pay + tuition fee" }
+      ],
+      "context_note": {
+        "scene": "Hablar de pagar cuentas o cuotas en tiendas de conveniencia de Taiwán.",
+        "why_not_literal": "En Taiwán el verbo 'jiǎo' (繳) se usa para pagar recibos, impuestos, servicios o matrícula en la tienda o con el kiosco ibon/FamiPort.",
+        "pronunciation_tip": "'tōng cháng' es 1º + 2º tono; 'jiǎo' es 3º tono y 'xué fèi' es 2º + 4º tono.",
+        "cloze_target": { "block_index": 3, "hint_es": "pagar matrícula" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "wǒ tōng cháng qù Seven jiǎo fèi yòng.",
+        "street_version_traditional": "我通常去 Seven 繳費用。",
+        "tamsui_note": "Puedes reemplazar 'xué fèi' por 'fèi yòng' (費用 = recibos/pagos) o 'diàn fèi' (電費 = luz)."
+      },
+      "qa_pair": {
+        "type": "A",
+        "partner_pinyin": "wǒ tōng cháng qù Seven jiǎo xué fèi.",
+        "partner_traditional": "我通常去 Seven 繳學費。",
+        "partner_spanish": "Normalmente voy a 7-Eleven a pagar la matrícula.",
+        "partner_english": "I usually go to 7-Eleven to pay the tuition fees."
+      },
+      "distractors": [
+        { "pinyin": "nǐ tōng cháng nǎ yì jiā chāo shāng qù jiǎo xué fèi?", "reason_es": "El verbo 'qù' va antes del lugar 'nǎ yì jiā chāo shāng'." },
+        { "pinyin": "nǐ tōng cháng qù nǎ yì jiā chāo shāng xué fèi jiǎo?", "reason_es": "El verbo 'jiǎo' va antes de 'xué fèi'." },
+        { "pinyin": "nǐ tōng cháng qù nǎ yì jiā chāo shāng jiǎo xué fèi ma?", "reason_es": "Preguntas con palabra interrogativa ('nǎ yì jiā') no llevan 'ma'." }
+      ]
+    },
+    {
+      "id": "m3_04",
+      "pinyin": "chú le xué fèi wài, Seven hái kě yǐ jiǎo shén me fèi yòng?",
+      "traditional": "除了學費外，Seven 還可以繳什麼費用？",
+      "audio_text": "除了學費外，Seven 還可以繳什麼費用？",
+      "spanish": "Además de la matrícula, ¿qué otros pagos se pueden hacer en 7-Eleven?",
+      "english": "Besides tuition fees, what other payments can I make at 7-Eleven?",
+      "blocks": [
+        { "pinyin": "chú le xué fèi wài", "traditional": "除了學費外", "role_es": "además de la matrícula", "literal": "besides + tuition + outside" },
+        { "pinyin": "Seven hái kě yǐ", "traditional": "Seven 還可以", "role_es": "7-Eleven también puede", "literal": "7-Eleven + still + can" },
+        { "pinyin": "jiǎo shén me fèi yòng", "traditional": "繳什麼費用", "role_es": "pagar qué tipo de recibos/costos", "literal": "pay + what + fee" }
+      ],
+      "context_note": {
+        "scene": "Consultar qué recibos o servicios puedes pagar en un 7-Eleven.",
+        "why_not_literal": "La estructura 'chú le ... wài / yǐ wài' significa 'además de... / aparte de...', y 'hái kě yǐ' suma 'también se puede'.",
+        "pronunciation_tip": "'chú le' es 2º tono + suave; 'hái' es 2º tono y 'kě yǐ' es 3º + 3º tono.",
+        "cloze_target": { "block_index": 1, "hint_es": "7-Eleven también puede" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "shuǐ fèi, diàn fèi, xìn yòng kǎ fèi dōu kě yǐ.",
+        "street_version_traditional": "水費、電費、信用卡費都可以。",
+        "tamsui_note": "Agua ('shuǐ fèi'), luz ('diàn fèi') y tarjeta de crédito ('xìn yòng kǎ fèi') son súper habituales en Taiwán."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "tíng chē fèi, diàn xìn fèi, shuǐ fèi hé diàn fèi.",
+        "partner_traditional": "停車費、電信費、水費和電費。",
+        "partner_spanish": "Estacionamiento, telefonía, agua y electricidad.",
+        "partner_english": "Parking fees, phone bills, water bills and electricity bills."
+      },
+      "distractors": [
+        { "pinyin": "chú le xué fèi wài, Seven kě yǐ hái jiǎo shén me fèi yòng?", "reason_es": "'hái' (también/además) va antes del verbo auxiliar 'kě yǐ'." },
+        { "pinyin": "xué fèi chú le wài, Seven hái kě yǐ jiǎo shén me fèi yòng?", "reason_es": "La construcción es 'chú le + [cosa] + wài'." },
+        { "pinyin": "chú le xué fèi wài, Seven hái kě yǐ jiǎo shén me fèi yòng ma?", "reason_es": "No se usa 'ma' al final cuando ya hay 'shén me'." }
+      ]
+    },
+    {
+      "id": "m3_05",
+      "pinyin": "Seven tí gōng shén me fú wù?",
+      "traditional": "Seven 提供什麼服務？",
+      "audio_text": "Seven 提供什麼服務？",
+      "spanish": "¿Qué servicios ofrece 7-Eleven?",
+      "english": "What services does 7-Eleven offer?",
+      "blocks": [
+        { "pinyin": "Seven", "traditional": "Seven", "role_es": "7-Eleven", "literal": "7-Eleven" },
+        { "pinyin": "tí gōng", "traditional": "提供", "role_es": "ofrecer / proveer", "literal": "provide / offer" },
+        { "pinyin": "shén me fú wù", "traditional": "什麼服務", "role_es": "qué servicios", "literal": "what + service" }
+      ],
+      "context_note": {
+        "scene": "Preguntar qué trámites o servicios puedes resolver en una tienda.",
+        "why_not_literal": "'tí gōng' (提供) es ofrecer/brindar (servicios, información, productos) y 'fú wù' (服務) es servicio.",
+        "pronunciation_tip": "'tí gōng' es 2º + 1º tono; 'fú wù' es 2º + 4º tono.",
+        "cloze_target": { "block_index": 1, "hint_es": "ofrecer / proveer" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "kě yǐ jì bāo guǒ, lǐng huò, hái yǒu yìn biǎo.",
+        "street_version_traditional": "可以寄包裹、領貨，還有印表。",
+        "tamsui_note": "En Taiwán el Seven no es solo snacks: ahí envías paquetes ('jì bāo guǒ') y recoges pedidos ('lǐng huò')."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "kě yǐ jì bāo guǒ hé lǐng huò.",
+        "partner_traditional": "可以寄包裹和領貨。",
+        "partner_spanish": "Se pueden enviar paquetes y recoger pedidos.",
+        "partner_english": "You can mail packages and pick up orders."
+      },
+      "distractors": [
+        { "pinyin": "Seven gōng tí shén me fú wù?", "reason_es": "El orden de la palabra es 'tí gōng', no 'gōng tí'." },
+        { "pinyin": "Seven tí gōng fú wù shén me?", "reason_es": "'shén me' va antes del sustantivo 'fú wù'." },
+        { "pinyin": "Seven tí gōng shén me fú wù ma?", "reason_es": "Las preguntas con 'shén me' no llevan 'ma'." }
+      ]
+    },
+    {
+      "id": "m3_06",
+      "pinyin": "nǐ qù Seven mǎi guò chē piào ma?",
+      "traditional": "你去 Seven 買過車票嗎？",
+      "audio_text": "你去 Seven 買過車票嗎？",
+      "spanish": "¿Alguna vez has comprado boletos de bus o tren en 7-Eleven?",
+      "english": "Have you ever bought bus or train tickets at 7-Eleven?",
+      "blocks": [
+        { "pinyin": "nǐ", "traditional": "你", "role_es": "tú", "literal": "you" },
+        { "pinyin": "qù Seven", "traditional": "去 Seven", "role_es": "ir a 7-Eleven", "literal": "go + 7-Eleven" },
+        { "pinyin": "mǎi guò", "traditional": "買過", "role_es": "haber comprado alguna vez (experiencia)", "literal": "buy + experienced" },
+        { "pinyin": "chē piào ma", "traditional": "車票嗎", "role_es": "boletos de transporte + pregunta Sí/No", "literal": "vehicle ticket + question" }
+      ],
+      "context_note": {
+        "scene": "Preguntar por la experiencia previa de sacar boletos en la tienda.",
+        "why_not_literal": "'guò' (過) pegado al verbo ('mǎi guò') marca experiencia de vida ('haberlo hecho alguna vez'), no una acción puntual de hoy.",
+        "pronunciation_tip": "'mǎi' es 3º tono; 'chē piào' es 1º + 4º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "haber comprado alguna vez" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "yǒu, mǎi guò kè yùn piào.",
+        "street_version_traditional": "有，買過客運票。",
+        "tamsui_note": "Responder 'yǒu' (sí, he tenido esa experiencia) es la forma natural de contestar preguntas con 'guò ... ma'."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "yǒu, mǎi guò.",
+        "partner_traditional": "有，買過。",
+        "partner_spanish": "Sí, he comprado.",
+        "partner_english": "Yes."
+      },
+      "distractors": [
+        { "pinyin": "nǐ qù Seven guò mǎi chē piào ma?", "reason_es": "'guò' va inmediatamente después del verbo 'mǎi', no de 'Seven'." },
+        { "pinyin": "nǐ mǎi guò qù Seven chē piào ma?", "reason_es": "Primero vas al lugar ('qù Seven') y luego compras ('mǎi guò chē piào')." },
+        { "pinyin": "nǐ qù Seven mǎi le chē piào ma?", "reason_es": "'guò' expresa experiencia previa ('alguna vez'); 'le' enfoca acción completada." }
+      ]
+    },
+    {
+      "id": "m3_07",
+      "pinyin": "wǒ zài dǎ bào gào.",
+      "traditional": "我在打報告。",
+      "audio_text": "我在打報告。",
+      "spanish": "Estoy escribiendo/redactando un reporte.",
+      "english": "I'm typing a report.",
+      "blocks": [
+        { "pinyin": "wǒ", "traditional": "我", "role_es": "yo", "literal": "I" },
+        { "pinyin": "zài", "traditional": "在", "role_es": "estando en acción (presente continuo)", "literal": "in progress" },
+        { "pinyin": "dǎ bào gào", "traditional": "打報告", "role_es": "escribir/teclear un informe o reporte", "literal": "type/hit + report" }
+      ],
+      "context_note": {
+        "scene": "Contar qué estás haciendo en este momento (estudio, trabajo o trámite).",
+        "why_not_literal": "En chino 'dǎ' (打, literalmente golpear/teclear) se combina con 'bào gào' (報告) para decir redactar/escribir un reporte o informe.",
+        "pronunciation_tip": "'zài' es 4º tono; 'dǎ' es 3º tono y 'bào gào' es 4º + 4º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "escribir/teclear un reporte" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "wǒ zài zhǔn bèi kǎo shì.",
+        "street_version_traditional": "我在準備考試。",
+        "tamsui_note": "La misma estructura 'wǒ zài + [verbo]' te sirve para decir 'estoy estudiando' ('wǒ zài dú shū') o 'estoy preparando examen'."
+      },
+      "qa_pair": {
+        "type": "A",
+        "partner_pinyin": "nǐ zài zuò shén me?",
+        "partner_traditional": "你在做什麼？",
+        "partner_spanish": "¿Qué estás haciendo?",
+        "partner_english": "What are you doing?"
+      },
+      "distractors": [
+        { "pinyin": "wǒ dǎ zài bào gào.", "reason_es": "'zài' (en progreso) va antes del verbo 'dǎ'." },
+        { "pinyin": "wǒ zài bào gào dǎ.", "reason_es": "El verbo 'dǎ' va antes del objeto 'bào gào'." },
+        { "pinyin": "wǒ yào zài dǎ bào gào le.", "reason_es": "'zài' indica acción en curso ahora mismo, no futuro con 'yào ... le'." }
+      ]
+    },
+    {
+      "id": "m3_08",
+      "pinyin": "nǐ yào kāi shǐ dú shū le ma?",
+      "traditional": "你要開始讀書了嗎？",
+      "audio_text": "你要開始讀書了嗎？",
+      "spanish": "¿Ya vas a empezar a estudiar?",
+      "english": "Are you beginning to study soon?",
+      "blocks": [
+        { "pinyin": "nǐ", "traditional": "你", "role_es": "tú", "literal": "you" },
+        { "pinyin": "yào kāi shǐ", "traditional": "要開始", "role_es": "vas a empezar / comenzar", "literal": "about to + begin" },
+        { "pinyin": "dú shū", "traditional": "讀書", "role_es": "estudiar / leer libros", "literal": "read + book" },
+        { "pinyin": "le ma", "traditional": "了嗎", "role_es": "inminencia + pregunta Sí/No", "literal": "imminent + question" }
+      ],
+      "context_note": {
+        "scene": "Preguntar o avisar que estás por ponerte a estudiar o leer.",
+        "why_not_literal": "'dú shū' (讀書) literalmente es 'leer libros', pero en el uso diario significa 'estudiar' (como en 'dú shū le ma?').",
+        "pronunciation_tip": "'kāi shǐ' es 1º + 3º tono; 'dú shū' es 2º + 1º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "estudiar / leer" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "duì, wǒ yào kāi shǐ dú shū le.",
+        "street_version_traditional": "對，我要開始讀書了。",
+        "tamsui_note": "Para decir 'ya voy a empezar' con cualquier acción, solo cambia 'dú shū' por el verbo que necesites."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "duì, yào kāi shǐ le.",
+        "partner_traditional": "對，要開始了。",
+        "partner_spanish": "Sí, ya voy a empezar.",
+        "partner_english": "Yes. I'm about to begin."
+      },
+      "distractors": [
+        { "pinyin": "nǐ kāi shǐ yào dú shū le ma?", "reason_es": "'yào' (a punto de) va antes de 'kāi shǐ'." },
+        { "pinyin": "nǐ yào kāi shǐ shū dú le ma?", "reason_es": "La palabra es 'dú shū', no 'shū dú'." },
+        { "pinyin": "nǐ yào kāi shǐ dú shū ma le?", "reason_es": "'le' va antes de la partícula final 'ma'." }
+      ]
+    }
+  ]
+}

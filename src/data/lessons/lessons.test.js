@@ -18,6 +18,8 @@ const REQUIRED_CARD_FIELDS = [
 ]
 // Signos que no forman parte de los bloques: cierre de frase y comas (ASCII y de ancho completo).
 const PUNCTUATION_PATTERN = /[?？.。!！,，]/g
+// Los espacios y los signos no son caracteres: "Seven 嗎" y "Seven嗎" son la misma frase.
+const comparable = (text) => text.replace(PUNCTUATION_PATTERN, '').replace(/\s+/g, '')
 
 describe('lesson files and roadmap.json', () => {
   it('lists every lesson JSON in the folder in roadmap.json', () => {
@@ -51,14 +53,14 @@ describe.each(roadmap.missions)('mission $id', (mission) => {
   it('builds the full pinyin sentence by joining the block pinyin in order', () => {
     for (const card of lesson.cards) {
       const joined = card.blocks.map((block) => block.pinyin).join(' ')
-      expect(joined).toBe(card.pinyin.replace(PUNCTUATION_PATTERN, ''))
+      expect(comparable(joined)).toBe(comparable(card.pinyin))
     }
   })
 
   it('builds the full traditional sentence by joining the block characters in order', () => {
     for (const card of lesson.cards) {
       const joined = card.blocks.map((block) => block.traditional).join('')
-      expect(joined).toBe(card.traditional.replace(PUNCTUATION_PATTERN, ''))
+      expect(comparable(joined)).toBe(comparable(card.traditional))
     }
   })
 

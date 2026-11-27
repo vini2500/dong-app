@@ -7,6 +7,7 @@ describe('getMissions', () => {
       'm0_cimientos',
       'm1_comida',
       'm2_transporte',
+      'm3_7eleven',
     ])
   })
 })
