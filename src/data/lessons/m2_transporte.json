@@ -1,0 +1,305 @@
+{
+  "mission_id": "m2_transporte",
+  "title_es": "Misión 2: Transporte, Rutas y Tamsui",
+  "title_en": "Mission 2: Transportation, Routes & Tamsui",
+  "book_source": "Chapter Four - Transportation (pp. 160-165, 172-177)",
+  "cards": [
+    {
+      "id": "m2_01",
+      "pinyin": "nǐ zuó tiān zěn me qù Qí jīn?",
+      "traditional": "你昨天怎麼去旗津？",
+      "audio_text": "你昨天怎麼去旗津？",
+      "spanish": "¿Cómo fuiste ayer a Qijin?",
+      "english": "How did you get to Qijin yesterday?",
+      "blocks": [
+        { "pinyin": "nǐ", "traditional": "你", "role_es": "tú", "literal": "you" },
+        { "pinyin": "zuó tiān", "traditional": "昨天", "role_es": "ayer (tiempo antes del verbo)", "literal": "yesterday" },
+        { "pinyin": "zěn me", "traditional": "怎麼", "role_es": "¿cómo? (medio de transporte o manera)", "literal": "how" },
+        { "pinyin": "qù", "traditional": "去", "role_es": "ir", "literal": "go" },
+        { "pinyin": "Qí jīn", "traditional": "旗津", "role_es": "Qijin (destino)", "literal": "Qijin" }
+      ],
+      "context_note": {
+        "scene": "Preguntar cómo llegó alguien a un lugar en transporte.",
+        "why_not_literal": "En chino 'zěn me' (¿cómo?) va justo antes del verbo 'qù' (ir), y 'zuó tiān' (ayer) va antes de 'zěn me'.",
+        "pronunciation_tip": "'zěn' es 3º tono y 'me' es tono neutro suave; 'Qí jīn' es 2º + 1º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "¿cómo?" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "nǐ zěn me qù Dàn shuǐ?",
+        "street_version_traditional": "你怎麼去淡水？",
+        "tamsui_note": "Si preguntas o te preguntan cómo ir a Tamsui, cambias el destino por 'Dàn shuǐ' (淡水) y se responde diciendo el medio (MRT, bus, moto)."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "wǒ dā jié yùn hé dù lún qù Qí jīn.",
+        "partner_traditional": "我搭捷運和渡輪去旗津。",
+        "partner_spanish": "Fui en MRT y en ferry a Qijin.",
+        "partner_english": "I took the MRT and the ferry to Qijin."
+      },
+      "distractors": [
+        { "pinyin": "nǐ zěn me zuó tiān qù Qí jīn?", "reason_es": "El tiempo ('zuó tiān') suele ir antes de 'zěn me', no después." },
+        { "pinyin": "nǐ zuó tiān qù zěn me Qí jīn?", "reason_es": "'zěn me' va antes del verbo 'qù', no entre 'qù' y el destino." },
+        { "pinyin": "nǐ zuó tiān zěn me Qí jīn qù?", "reason_es": "El destino ('Qí jīn') va después de 'qù', nunca antes." }
+      ]
+    },
+    {
+      "id": "m2_02",
+      "pinyin": "wǒ dā jié yùn hé dù lún qù Qí jīn.",
+      "traditional": "我搭捷運和渡輪去旗津。",
+      "audio_text": "我搭捷運和渡輪去旗津。",
+      "spanish": "Tomé el MRT y el ferry para ir a Qijin.",
+      "english": "I took the MRT and the ferry to go to Qijin.",
+      "blocks": [
+        { "pinyin": "wǒ", "traditional": "我", "role_es": "yo", "literal": "I" },
+        { "pinyin": "dā jié yùn", "traditional": "搭捷運", "role_es": "tomar el MRT / metro", "literal": "take + MRT" },
+        { "pinyin": "hé", "traditional": "和", "role_es": "y", "literal": "and" },
+        { "pinyin": "dù lún", "traditional": "渡輪", "role_es": "ferry", "literal": "ferry" },
+        { "pinyin": "qù Qí jīn", "traditional": "去旗津", "role_es": "ir a Qijin", "literal": "go + Qijin" }
+      ],
+      "context_note": {
+        "scene": "Explicar qué transporte usaste para llegar a un lugar.",
+        "why_not_literal": "El verbo 'dā' (搭) se usa para tomar transporte público (MRT, bus, tren, ferry, avión). En el habla rápida taiwanesa 'hé' (y) a menudo suena como 'gēn' o 'hàn'.",
+        "pronunciation_tip": "'dā' es 1º tono alto y plano; 'jié yùn' es 2º + 4º tono.",
+        "cloze_target": { "block_index": 1, "hint_es": "tomar el MRT" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "wǒ dā jié yùn qù Dàn shuǐ.",
+        "street_version_traditional": "我搭捷運去淡水。",
+        "tamsui_note": "La línea roja del MRT de Taipéi llega directo a Tamsui (淡水站). 'dā jié yùn' es la frase más útil del día a día."
+      },
+      "qa_pair": {
+        "type": "A",
+        "partner_pinyin": "nǐ zuó tiān zěn me qù Qí jīn?",
+        "partner_traditional": "你昨天怎麼去旗津？",
+        "partner_spanish": "¿Cómo fuiste ayer a Qijin?",
+        "partner_english": "How did you get to Qijin yesterday?"
+      },
+      "distractors": [
+        { "pinyin": "wǒ qí jié yùn qù Qí jīn.", "reason_es": "'qí' es montar/ir a caballo, bici o scooter; para MRT/bus/ferry se usa 'dā'." },
+        { "pinyin": "wǒ dā jié yùn Qí jīn qù.", "reason_es": "'qù' va antes del destino 'Qí jīn'." },
+        { "pinyin": "wǒ dā dù lún hé jié yùn qù Qí jīn.", "reason_es": "El orden de los medios quedó invertido respecto a la frase base." }
+      ]
+    },
+    {
+      "id": "m2_03",
+      "pinyin": "wǒ xiān dā hóng xiàn, zài zhuǎn dā jú xiàn.",
+      "traditional": "我先搭紅線，再轉搭橘線。",
+      "audio_text": "我先搭紅線，再轉搭橘線。",
+      "spanish": "Primero tomo la línea roja y luego hago transbordo a la línea naranja.",
+      "english": "First I take the red line, then transfer to the orange line.",
+      "blocks": [
+        { "pinyin": "wǒ", "traditional": "我", "role_es": "yo", "literal": "I" },
+        { "pinyin": "xiān dā hóng xiàn", "traditional": "先搭紅線", "role_es": "primero tomar la línea roja", "literal": "first + take + red line" },
+        { "pinyin": "zài zhuǎn dā", "traditional": "再轉搭", "role_es": "luego hacer transbordo a", "literal": "then + transfer + take" },
+        { "pinyin": "jú xiàn", "traditional": "橘線", "role_es": "línea naranja", "literal": "orange line" }
+      ],
+      "context_note": {
+        "scene": "Describir una ruta de metro/MRT con transbordo.",
+        "why_not_literal": "'xiān ... zài ...' marca el orden 'primero... y luego...'. 'zhuǎn dā' (轉搭) significa hacer transbordo a otro transporte.",
+        "pronunciation_tip": "'xiān' es 1º tono; 'zhuǎn' es 3º tono (baja y sube) y 'jú' es 2º tono (sube).",
+        "cloze_target": { "block_index": 2, "hint_es": "luego hacer transbordo a" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "yào zài Měi lì dǎo zhàn zhuǎn chē.",
+        "street_version_traditional": "要在美麗島站轉車。",
+        "tamsui_note": "En el MRT de Taiwán oirás 'zhuǎn chē' (轉車 = cambiar de tren/hacer transbordo) en los anuncios o al pedir ruta."
+      },
+      "qa_pair": {
+        "type": "A",
+        "partner_pinyin": "yào zěn me dào nà lǐ?",
+        "partner_traditional": "要怎麼到那裡？",
+        "partner_spanish": "¿Cómo se llega allá?",
+        "partner_english": "How do you get there?"
+      },
+      "distractors": [
+        { "pinyin": "wǒ zài dā hóng xiàn, xiān zhuǎn dā jú xiàn.", "reason_es": "'xiān' (primero) y 'zài' (luego) están invertidos." },
+        { "pinyin": "wǒ xiān dā hóng xiàn, zài dā zhuǎn jú xiàn.", "reason_es": "'zhuǎn' va antes de 'dā' ('zhuǎn dā' = hacer transbordo y tomar)." },
+        { "pinyin": "wǒ xiān jú xiàn dā hóng xiàn.", "reason_es": "Falta el conector 'zài' y se mezclaron las líneas." }
+      ]
+    },
+    {
+      "id": "m2_04",
+      "pinyin": "wǒ zuó tiān qí jī chē qù shàng bān.",
+      "traditional": "我昨天騎機車去上班。",
+      "audio_text": "我昨天騎機車去上班。",
+      "spanish": "Ayer fui a trabajar en moto / scooter.",
+      "english": "I rode a scooter to work yesterday.",
+      "blocks": [
+        { "pinyin": "wǒ", "traditional": "我", "role_es": "yo", "literal": "I" },
+        { "pinyin": "zuó tiān", "traditional": "昨天", "role_es": "ayer", "literal": "yesterday" },
+        { "pinyin": "qí jī chē", "traditional": "騎機車", "role_es": "ir/montar en scooter o moto", "literal": "ride + scooter" },
+        { "pinyin": "qù shàng bān", "traditional": "去上班", "role_es": "ir a trabajar", "literal": "go + go to work" }
+      ],
+      "context_note": {
+        "scene": "Hablar de moverse en scooter o bicicleta en Taiwán.",
+        "why_not_literal": "En Taiwán 'jī chē' (機車) es el scooter/moto de todos los días, y el verbo es 'qí' (騎), no 'dā'. 'shàng bān' significa ir al trabajo.",
+        "pronunciation_tip": "'qí' es 2º tono (sube); 'jī chē' es 1º + 1º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "ir en scooter/moto" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "wǒ dōu qí jī chē chū mén.",
+        "street_version_traditional": "我都騎機車出門。",
+        "tamsui_note": "En Tamsui y en todo Taiwán verás muchísimos scooters; 'qí jī chē' (騎機車) es vocabulario de supervivencia."
+      },
+      "qa_pair": {
+        "type": "A",
+        "partner_pinyin": "nǐ zuó tiān zěn me qù shàng bān?",
+        "partner_traditional": "你昨天怎麼去上班？",
+        "partner_spanish": "¿Cómo fuiste a trabajar ayer?",
+        "partner_english": "How did you go to work yesterday?"
+      },
+      "distractors": [
+        { "pinyin": "wǒ zuó tiān dā jī chē qù shàng bān.", "reason_es": "Para scooter/bici se usa 'qí', no 'dā'." },
+        { "pinyin": "wǒ qí jī chē zuó tiān qù shàng bān.", "reason_es": "'zuó tiān' va antes del verbo 'qí'." },
+        { "pinyin": "wǒ zuó tiān qí jī chē shàng bān qù.", "reason_es": "'qù shàng bān' va en ese orden al final." }
+      ]
+    },
+    {
+      "id": "m2_05",
+      "pinyin": "nǐ yào chū mén le ma?",
+      "traditional": "你要出門了嗎？",
+      "audio_text": "你要出門了嗎？",
+      "spanish": "¿Ya vas a salir de casa?",
+      "english": "Are you ready to go soon?",
+      "blocks": [
+        { "pinyin": "nǐ", "traditional": "你", "role_es": "tú", "literal": "you" },
+        { "pinyin": "yào", "traditional": "要", "role_es": "a punto de (con 'le' al final)", "literal": "about to" },
+        { "pinyin": "chū mén", "traditional": "出門", "role_es": "salir de casa / salir a la calle", "literal": "exit + door" },
+        { "pinyin": "le ma", "traditional": "了嗎", "role_es": "inminencia + pregunta Sí/No", "literal": "imminent + question" }
+      ],
+      "context_note": {
+        "scene": "Coordinar salida o preguntar si alguien ya está listo para salir.",
+        "why_not_literal": "'chū mén' (出門) significa salir de casa/edificio. La estructura 'yào + [verbo] + le' indica que algo está por pasar ya mismo.",
+        "pronunciation_tip": "'chū mén' es 1º + 2º tono; 'le ma' suena suave y ligero al final.",
+        "cloze_target": { "block_index": 2, "hint_es": "salir de casa" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "wǒ kuài yào chū mén le.",
+        "street_version_traditional": "我快要出門了。",
+        "tamsui_note": "Para avisar que ya vas saliendo de casa hacia el MRT o el bus, di 'wǒ kuài yào chū mén le'."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "duì, dà yuē sān fēn zhōng hòu.",
+        "partner_traditional": "對，大約三分鐘後。",
+        "partner_spanish": "Sí, en unos tres minutos.",
+        "partner_english": "Yes. In about 3 minutes."
+      },
+      "distractors": [
+        { "pinyin": "nǐ chū mén le yào ma?", "reason_es": "'yào' va antes de 'chū mén', y 'le ma' cierra la frase." },
+        { "pinyin": "nǐ zài chū mén le ma?", "reason_es": "'yào ... le' expresa estar por salir; 'zài' es acción en curso." },
+        { "pinyin": "nǐ yào chū mén ma le?", "reason_es": "'le' va antes de la partícula de pregunta 'ma'." }
+      ]
+    },
+    {
+      "id": "m2_06",
+      "pinyin": "wǒ zhèng zài zhǔn bèi yào chū fā le.",
+      "traditional": "我正在準備要出發了。",
+      "audio_text": "我正在準備要出發了。",
+      "spanish": "Me estoy alistando; ya voy a salir/partir.",
+      "english": "I'm getting ready. I'm leaving soon.",
+      "blocks": [
+        { "pinyin": "wǒ", "traditional": "我", "role_es": "yo", "literal": "I" },
+        { "pinyin": "zhèng zài zhǔn bèi", "traditional": "正在準備", "role_es": "estoy preparándome / alistándome", "literal": "in progress + prepare" },
+        { "pinyin": "yào chū fā le", "traditional": "要出發了", "role_es": "ya voy a partir / salir", "literal": "about to + set off + imminent" }
+      ],
+      "context_note": {
+        "scene": "Avisar que te estás preparando para salir a un paseo o viaje.",
+        "why_not_literal": "'chū fā' (出發) es emprender el camino o salir hacia un destino, más enfocado en la partida que 'chū mén'.",
+        "pronunciation_tip": "'zhèng zài' es 4º + 4º tono; 'chū fā' es 1º + 1º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "ya voy a salir/partir" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "wǒ zhǔn bèi chū fā le!",
+        "street_version_traditional": "我準備出發了！",
+        "tamsui_note": "En conversación casual suele acortarse a 'wǒ zhǔn bèi chū fā le!' (¡ya estoy listo para salir!)"
+      },
+      "qa_pair": {
+        "type": "A",
+        "partner_pinyin": "nǐ zhǔn bèi hǎo le ma?",
+        "partner_traditional": "你準備好了嗎？",
+        "partner_spanish": "¿Ya estás listo?",
+        "partner_english": "Are you ready?"
+      },
+      "distractors": [
+        { "pinyin": "wǒ zhǔn bèi zhèng zài yào chū fā le.", "reason_es": "'zhèng zài' va antes del verbo 'zhǔn bèi'." },
+        { "pinyin": "wǒ zhèng zài zhǔn bèi fā chū le.", "reason_es": "El orden correcto de la palabra es 'chū fā', no 'fā chū'." },
+        { "pinyin": "wǒ zhèng zài zhǔn bèi yào chū fā ma.", "reason_es": "Es una afirmación, no una pregunta; cierra con 'le'." }
+      ]
+    },
+    {
+      "id": "m2_07",
+      "pinyin": "nǐ míng tiān huì dā kè yùn qù Kěn dīng ma?",
+      "traditional": "你明天會搭客運去墾丁嗎？",
+      "audio_text": "你明天會搭客運去墾丁嗎？",
+      "spanish": "¿Mañana vas a ir en autobús interurbano a Kenting?",
+      "english": "Are you taking a bus to Kenting tomorrow?",
+      "blocks": [
+        { "pinyin": "nǐ", "traditional": "你", "role_es": "tú", "literal": "you" },
+        { "pinyin": "míng tiān", "traditional": "明天", "role_es": "mañana (tiempo futuro antes de 'huì')", "literal": "tomorrow" },
+        { "pinyin": "huì dā kè yùn", "traditional": "會搭客運", "role_es": "tomará + autobús interurbano", "literal": "will + take + long-distance bus" },
+        { "pinyin": "qù Kěn dīng ma", "traditional": "去墾丁嗎", "role_es": "ir a Kenting + pregunta Sí/No", "literal": "go + Kenting + question" }
+      ],
+      "context_note": {
+        "scene": "Preguntar por un viaje futuro en bus de larga distancia.",
+        "why_not_literal": "'kè yùn' (客運) es el bus interurbano/de viaje; para bus urbano se usa 'gōng chē' (公車).",
+        "pronunciation_tip": "'míng tiān' es 2º + 1º tono; 'kè yùn' es 4º + 4º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "tomará autobús interurbano" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "nǐ míng tiān huì dā gōng chē qù ma?",
+        "street_version_traditional": "你明天會搭公車去嗎？",
+        "tamsui_note": "Para buses de la ciudad en Tamsui o Taipéi se dice 'gōng chē' (公車)."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "duì, huì.",
+        "partner_traditional": "對，會。",
+        "partner_spanish": "Sí, iré / sí.",
+        "partner_english": "Yes."
+      },
+      "distractors": [
+        { "pinyin": "nǐ huì míng tiān dā kè yùn qù Kěn dīng ma?", "reason_es": "El tiempo futuro ('míng tiān') va antes de 'huì'." },
+        { "pinyin": "nǐ míng tiān dā huì kè yùn qù Kěn dīng ma?", "reason_es": "'huì' va antes de 'dā'." },
+        { "pinyin": "nǐ míng tiān huì dā kè yùn Kěn dīng qù ma?", "reason_es": "'qù' va antes del destino 'Kěn dīng'." }
+      ]
+    },
+    {
+      "id": "m2_08",
+      "pinyin": "nǐ yào qù kǎo jià zhào le ma?",
+      "traditional": "你要去考駕照了嗎？",
+      "audio_text": "你要去考駕照了嗎？",
+      "spanish": "¿Ya vas a presentar el examen de licencia de conducir?",
+      "english": "Are you going to take the driver's license test soon?",
+      "blocks": [
+        { "pinyin": "nǐ", "traditional": "你", "role_es": "tú", "literal": "you" },
+        { "pinyin": "yào qù", "traditional": "要去", "role_es": "vas a ir a", "literal": "want/about to + go" },
+        { "pinyin": "kǎo jià zhào", "traditional": "考駕照", "role_es": "hacer el examen de licencia de conducir", "literal": "test + driver's license" },
+        { "pinyin": "le ma", "traditional": "了嗎", "role_es": "inminencia + pregunta Sí/No", "literal": "imminent + question" }
+      ],
+      "context_note": {
+        "scene": "Hablar de tramitar o examinarse para licencia de conducir/scooter.",
+        "why_not_literal": "'kǎo' (考) es hacer examen y 'jià zhào' (駕照) es licencia de conducir. Con 'yào ... le' indica que está próximo.",
+        "pronunciation_tip": "'kǎo' es 3º tono; 'jià zhào' es 4º + 4º tono.",
+        "cloze_target": { "block_index": 2, "hint_es": "examen de licencia de conducir" }
+      },
+      "taiwan_local": {
+        "street_version_pinyin": "nǐ yào kǎo jī chē jià zhào le ma?",
+        "street_version_traditional": "你要考機車駕照了嗎？",
+        "tamsui_note": "En Taiwán es súper común especificar 'jī chē jià zhào' (機車駕照 = licencia de scooter/moto)."
+      },
+      "qa_pair": {
+        "type": "Q",
+        "partner_pinyin": "duì, zhè ge xīng qí wǔ.",
+        "partner_traditional": "對，這個星期五。",
+        "partner_spanish": "Sí, este viernes.",
+        "partner_english": "Yes. This Friday."
+      },
+      "distractors": [
+        { "pinyin": "nǐ yào qù jià zhào kǎo le ma?", "reason_es": "La expresión es 'kǎo jià zhào' (examinarse para licencia), no al revés." },
+        { "pinyin": "nǐ qù yào kǎo jià zhào le ma?", "reason_es": "'yào' va antes de 'qù'." },
+        { "pinyin": "nǐ yào qù kǎo jià zhào ma le?", "reason_es": "'le' va antes de la partícula de pregunta 'ma'." }
+      ]
+    }
+  ]
+}

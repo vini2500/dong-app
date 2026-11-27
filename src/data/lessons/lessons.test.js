@@ -16,7 +16,8 @@ const REQUIRED_CARD_FIELDS = [
   'qa_pair',
   'distractors',
 ]
-const PUNCTUATION_PATTERN = /[?？.。!！]/g
+// Signos que no forman parte de los bloques: cierre de frase y comas (ASCII y de ancho completo).
+const PUNCTUATION_PATTERN = /[?？.。!！,，]/g
 
 describe('lesson files and roadmap.json', () => {
   it('lists every lesson JSON in the folder in roadmap.json', () => {

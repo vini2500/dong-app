@@ -15,6 +15,14 @@
       "badge_es": "Comida y Café",
       "title_es": "Misión 1: Pedir Comida, Café y Cuenta",
       "title_en": "Mission 1: Ordering Food, Coffee & Bill"
+    },
+    {
+      "id": "m2_transporte",
+      "file": "m2_transporte.json",
+      "order": 2,
+      "badge_es": "Transporte",
+      "title_es": "Misión 2: Transporte, Rutas y Tamsui",
+      "title_en": "Mission 2: Transportation, Routes & Tamsui"
     }
   ]
 }

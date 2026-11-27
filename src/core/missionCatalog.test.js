@@ -3,7 +3,11 @@ import { findMission, getLesson, getMissions } from './missionCatalog.js'
 
 describe('getMissions', () => {
   it('returns the roadmap missions sorted by their order', () => {
-    expect(getMissions().map((mission) => mission.id)).toEqual(['m0_cimientos', 'm1_comida'])
+    expect(getMissions().map((mission) => mission.id)).toEqual([
+      'm0_cimientos',
+      'm1_comida',
+      'm2_transporte',
+    ])
   })
 })
 
