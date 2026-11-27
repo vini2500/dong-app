@@ -3,8 +3,9 @@ import AudioPill from './AudioPill.jsx'
 import BlockItem from './BlockItem.jsx'
 import ContextSheet from './ContextSheet.jsx'
 import PopCard from './PopCard.jsx'
+import SelfCheck from './SelfCheck.jsx'
 
-export default function LessonCard({ card, layers }) {
+export default function LessonCard({ card, layers, onResult }) {
   const [isSheetOpen, setIsSheetOpen] = useState(false)
 
   return (
@@ -29,6 +30,8 @@ export default function LessonCard({ card, layers }) {
       >
         Ver contexto y giro en Taiwán
       </button>
+
+      <SelfCheck cardId={card.id} onResult={onResult} />
 
       {isSheetOpen && (
         <ContextSheet

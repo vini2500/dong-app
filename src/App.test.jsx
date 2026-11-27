@@ -19,7 +19,13 @@ describe('App shell', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Juegos' }))
 
     expect(screen.getByRole('heading', { name: 'Juegos' })).toBeInTheDocument()
-    for (const label of ['Escucha', 'Armar frase', 'Trampa de contexto', 'Pregunta y respuesta']) {
+    for (const label of [
+      'Escucha',
+      'Armar frase',
+      'Trampa de contexto',
+      'Pregunta y respuesta',
+      'Contrarreloj',
+    ]) {
       expect(screen.getByRole('button', { name: label })).toBeInTheDocument()
     }
   })

@@ -3,12 +3,14 @@ import BottomNav from './ui/BottomNav.jsx'
 import { DEFAULT_LAYERS, VIEW_COLORS } from './config/appConfig.js'
 import { readActiveMissionId, writeActiveMissionId } from './core/activeMission.js'
 import { findMission, getLesson, getMissions } from './core/missionCatalog.js'
+import { recordCardResult } from './core/srsEngine.js'
 import HomeMissions from './pages/HomeMissions.jsx'
 import GamesHub from './pages/GamesHub.jsx'
 import ErrorsRescue from './pages/ErrorsRescue.jsx'
 import ProgressMap from './pages/ProgressMap.jsx'
 
 const MISSIONS = getMissions()
+const ALL_CARDS = MISSIONS.flatMap((mission) => getLesson(mission).cards)
 
 const VIEWS = Object.freeze({
   missions: HomeMissions,
@@ -16,6 +18,10 @@ const VIEWS = Object.freeze({
   errors: ErrorsRescue,
   map: ProgressMap,
 })
+
+function handleResult(cardId, isCorrect) {
+  recordCardResult(cardId, isCorrect)
+}
 
 export default function App() {
   const [activeView, setActiveView] = useState('missions')
@@ -44,9 +50,11 @@ export default function App() {
           missions={MISSIONS}
           mission={mission}
           lesson={lesson}
+          allCards={ALL_CARDS}
           layers={layers}
           onToggleLayer={handleToggleLayer}
           onSelectMission={handleSelectMission}
+          onResult={handleResult}
         />
       </div>
       <BottomNav activeView={activeView} onChange={setActiveView} />

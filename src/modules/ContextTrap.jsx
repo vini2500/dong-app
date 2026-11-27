@@ -24,7 +24,7 @@ export default function ContextTrap({ cards, visibleLayers, onResult }) {
   )
 }
 
-function ContextTrapCard({ card, visibleLayers, onResult }) {
+export function ContextTrapCard({ card, visibleLayers, onResult }) {
   const [options] = useState(() =>
     shuffle([
       { pinyin: card.pinyin, isCorrect: true, reason: '' },

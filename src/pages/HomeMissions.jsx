@@ -11,6 +11,7 @@ export default function HomeMissions({
   layers,
   onToggleLayer,
   onSelectMission,
+  onResult,
 }) {
   return (
     <section className="flex flex-col gap-5 px-4 pt-8 pb-32">
@@ -23,12 +24,12 @@ export default function HomeMissions({
 
       <LayerPills layers={layers} onToggle={onToggleLayer} />
 
-      <MissionCards key={mission.id} cards={lesson.cards} layers={layers} />
+      <MissionCards key={mission.id} cards={lesson.cards} layers={layers} onResult={onResult} />
     </section>
   )
 }
 
-function MissionCards({ cards, layers }) {
+function MissionCards({ cards, layers, onResult }) {
   const navigation = useCardNavigation(cards.length)
   const card = cards[navigation.index]
 
@@ -40,7 +41,7 @@ function MissionCards({ cards, layers }) {
         onPrevious={navigation.previous}
         onNext={navigation.next}
       />
-      <LessonCard key={card.id} card={card} layers={layers} />
+      <LessonCard key={card.id} card={card} layers={layers} onResult={onResult} />
     </>
   )
 }

@@ -28,7 +28,7 @@ export default function BlockBuilder({ cards, visibleLayers, onResult }) {
   )
 }
 
-function BlockBuilderCard({ card, visibleLayers, onResult }) {
+export function BlockBuilderCard({ card, visibleLayers, onResult }) {
   const [tiles] = useState(() =>
     shuffle(card.blocks.map((block, blockIndex) => ({ block, blockIndex }))),
   )

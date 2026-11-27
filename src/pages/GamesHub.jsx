@@ -4,13 +4,15 @@ import LayerPills from '../ui/LayerPills.jsx'
 
 const DEFAULT_GAME = ACTIVE_GAMES[0]
 
-export default function GamesHub({ lesson, layers, onToggleLayer }) {
+export default function GamesHub({ lesson, allCards, layers, onToggleLayer, onResult }) {
   const [gameId, setGameId] = useState(DEFAULT_GAME.id)
   const [score, setScore] = useState({ correct: 0, wrong: 0 })
   const game = ACTIVE_GAMES.find((candidate) => candidate.id === gameId) ?? DEFAULT_GAME
   const GameComponent = game.Component
+  const gameCards = game.usesAllMissions ? allCards : lesson.cards
 
-  function recordResult(_cardId, isCorrect) {
+  function recordResult(cardId, isCorrect) {
+    onResult(cardId, isCorrect)
     setScore((current) =>
       isCorrect
         ? { ...current, correct: current.correct + 1 }
@@ -52,7 +54,7 @@ export default function GamesHub({ lesson, layers, onToggleLayer }) {
 
       <GameComponent
         key={`${lesson.mission_id}-${game.id}`}
-        cards={lesson.cards}
+        cards={gameCards}
         visibleLayers={layers}
         onResult={recordResult}
       />
