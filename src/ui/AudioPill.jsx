@@ -32,12 +32,12 @@ export default function AudioPill({ text }) {
   const waveClass = playingRate ? 'animate-pulse' : 'opacity-60'
 
   return (
-    <div className="flex items-center gap-2 rounded-full border-2 border-black bg-blue-600 p-1.5 text-white shadow-[3px_3px_0_0_#000]">
+    <div className="flex items-center gap-2 rounded-full border-2 border-black bg-[#93E1FF] p-1.5 text-black shadow-[3px_3px_0_0_#000]">
       <span aria-hidden="true" className="flex h-6 items-end gap-0.5 px-2">
         {WAVE_HEIGHTS.map((height, index) => (
           <span
             key={index}
-            className={`w-1 rounded-full bg-white ${waveClass}`}
+            className={`w-1 rounded-full bg-black ${waveClass}`}
             style={{ height }}
           />
         ))}
@@ -47,7 +47,7 @@ export default function AudioPill({ text }) {
           key={label}
           type="button"
           onClick={() => handlePlay(rate)}
-          className="min-h-11 rounded-full bg-white px-3 text-sm font-bold text-blue-700"
+          className="min-h-11 rounded-full border-2 border-black bg-white px-3 text-sm font-bold text-black"
         >
           {label}
         </button>

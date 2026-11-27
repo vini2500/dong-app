@@ -2,6 +2,22 @@
 
 @theme {
   --font-zh: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  --animate-sheet-up: sheet-up 250ms ease-out;
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sheet-up {
+    animation: none;
+  }
 }
 
 html,

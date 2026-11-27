@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor } from '@testing-library/react'
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import lesson from '../data/lessons/m0_cimientos.json'
 import HomeMissions from './HomeMissions.jsx'
@@ -65,10 +65,31 @@ describe('HomeMissions', () => {
     expect(utterance.rate).toBe(0.7)
   })
 
-  it('copies a doubt prompt that contains the phrase when pressing Copiar duda', async () => {
+  it('plays only the tapped block, in zh-TW at normal speed', () => {
     render(<HomeMissions />)
 
-    fireEvent.click(screen.getByRole('button', { name: /copiar duda/i }))
+    fireEvent.click(screen.getByRole('button', { name: 'Escuchar nǐ' }))
+
+    const utterance = synth.speak.mock.calls.at(-1)[0]
+    expect(utterance.text).toBe('你')
+    expect(utterance.lang).toBe('zh-TW')
+    expect(utterance.rate).toBe(1)
+  })
+
+  it('shows the card position and disables navigation when the mission has one card', () => {
+    render(<HomeMissions />)
+
+    expect(screen.getByText('1 / 1')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Anterior' })).toBeDisabled()
+    expect(screen.getByRole('button', { name: 'Siguiente' })).toBeDisabled()
+  })
+
+  it('copies a doubt prompt from inside the context sheet', async () => {
+    render(<HomeMissions />)
+
+    fireEvent.click(screen.getByRole('button', { name: /ver contexto/i }))
+    const sheet = screen.getByRole('dialog')
+    fireEvent.click(within(sheet).getByRole('button', { name: /copiar duda/i }))
 
     await waitFor(() =>
       expect(navigator.clipboard.writeText).toHaveBeenCalledWith(
